@@ -1,0 +1,14 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.translation
+*.import
+
+# Personal / generated project files (keep repo focused on addons/nce/)
+/nce_scripts/
+/nce_library/
+*.tscn
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db

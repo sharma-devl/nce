@@ -1,0 +1,10 @@
+# Normalize line endings for clean cross-platform Godot AssetLib packages
+* text=auto eol=lf
+*.gd text eol=lf
+*.cfg text eol=lf
+*.md text eol=lf
+*.json text eol=lf
+
+# Exclude non-addon files when archiving via `git archive`
+/.gitattributes export-ignore
+/core/nce_test_runner.gd export-ignore
